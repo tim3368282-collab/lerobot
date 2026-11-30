@@ -10,7 +10,6 @@ Robotic Arm: ACT Imitation Learning and Real-world Pick-and-Place
 2. Technologies
 ```text
 Python
-PyTorch
 LeRobot
 ACT Imitation Learning
 Kaggle GPU Environment
