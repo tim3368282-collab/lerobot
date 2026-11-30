@@ -2,9 +2,10 @@
 Robotic Arm: ACT Imitation Learning and Real-world Pick-and-Place
 
 1. Project Overview
+
 本專案以 SO-100 實體機械臂為平台，使用開源 LeRobot 相關工具與 ACT（Action Chunking with Transformers）模仿學習策略，實作模型訓練與實體機械臂控制。
 
-  專案目標是了解如何利用示範資料訓練機器人策略，並將訓練後的模型應用於實際物品夾取與放置任務。
+專案目標是了解如何利用示範資料訓練機器人策略，並將訓練後的模型應用於實際物品夾取與放置任務。
 
 2. Technologies
 ```text
