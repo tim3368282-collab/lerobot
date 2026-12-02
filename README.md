@@ -46,7 +46,7 @@ video: video_overhead.mp4, video_on_wrist.mp4
 
 6. References
 ```text
-GenkiArm source repository: https://gitee.com/huahuaze/genkiarm
+GenkiArm source: https://gitee.com/huahuaze/genkiarm
 LeRobot: https://github.com/huggingface/lerobot
 ```
 
