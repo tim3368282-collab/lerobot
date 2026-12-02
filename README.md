@@ -46,7 +46,6 @@ video: video_overhead.mp4, video_on_wrist.mp4
 
 6. References
 ```text
-Kaggle training notebook: https://www.kaggle.com/code/timjas/lerobot
 GenkiArm source repository: https://gitee.com/huahuaze/genkiarm
 LeRobot: https://github.com/huggingface/lerobot
 ```
